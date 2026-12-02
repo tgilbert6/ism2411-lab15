@@ -7,5 +7,5 @@
 From this folder:
 
 ```
-python3 clean_sales.py
+python3 aggregate.py
 ```
